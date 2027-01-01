@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Statistiques GitHub de Tacxou, Rank: B+</title>
-        <desc id="descId">Total d&#39;&#233;toiles: 12, Total des Commits  : 2475, Total des PRs: 97, Nombre total d&#39;incidents: 118, Contribu&#233; &#224; (l&#39;ann&#233;e derni&#232;re): 29</desc>
+        <desc id="descId">Total d&#39;&#233;toiles: 12, Total des Commits  : 2475, Total des PRs: 97, Nombre total d&#39;incidents: 118, Contribu&#233; &#224; (l&#39;ann&#233;e derni&#232;re): 30</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -229,7 +229,7 @@
         x="269.01"
         y="12.5"
         data-testid="contribs"
-      >29</text>
+      >30</text>
     </g>
   </g>
     </svg>
